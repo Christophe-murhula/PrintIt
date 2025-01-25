@@ -6,12 +6,10 @@ header {
   align-items: center;
   padding-bottom: 0.5rem;
 }
-
 header a {
   height: -moz-fit-content;
   height: fit-content;
 }
-
 header img {
   -o-object-fit: cover;
      object-fit: cover;

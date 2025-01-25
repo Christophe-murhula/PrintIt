@@ -1,0 +1,49 @@
+.banner {
+  position: relative;
+  height: 50vh;
+
+  img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+  }
+
+  ul {
+    position: relative;
+
+    li {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 50vh;
+    }
+  }
+
+  &__text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 60%;
+    text-shadow: 1px 2px 0 rgba(0, 0, 0, 0.5);
+  }
+
+  button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    height: 15%;
+  }
+
+  &__left-arrow {
+    left: 1%;
+  }
+  &__right-arrow {
+    right: 1%;
+  }
+}

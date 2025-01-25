@@ -8,12 +8,14 @@ header {
   align-items: center;
 
   padding-bottom: $small-spacing;
-}
-header a {
-  height: fit-content;
-}
-header img {
-  object-fit: cover;
-  height: map-get($mobile-font-sizes, logo-size);
-  width: auto;
+
+  a {
+    height: fit-content;
+  }
+
+  img {
+    object-fit: cover;
+    height: map-get($mobile-font-sizes, logo-size);
+    width: auto;
+  }
 }

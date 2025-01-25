@@ -6,12 +6,10 @@ header {
   align-items: center;
   padding-bottom: 0.5rem;
 }
-
 header a {
   height: -moz-fit-content;
   height: fit-content;
 }
-
 header img {
   -o-object-fit: cover;
      object-fit: cover;
@@ -33,6 +31,51 @@ header img {
 #CTA.contact-CTA {
   background-color: #3396c0;
   color: white;
+}
+
+.banner {
+  position: relative;
+  height: 50vh;
+}
+.banner img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+.banner ul {
+  position: relative;
+}
+.banner ul li {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 50vh;
+}
+.banner__text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 60%;
+  text-shadow: 1px 2px 0 rgba(0, 0, 0, 0.5);
+}
+.banner button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  height: 15%;
+}
+.banner__left-arrow {
+  left: 1%;
+}
+.banner__right-arrow {
+  right: 1%;
 }
 
 * {
