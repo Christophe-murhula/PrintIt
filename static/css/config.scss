@@ -4,17 +4,15 @@ $tertiary-color: #eee325;
 $contact-block-bg: #e6f4fb;
 $footer-bg: #28363d;
 
-@media screen and (max-width: 540px) {
-  $bloc-spacing: 2rem;
-  $large-spacing: 1.5rem;
-  $medium-spacing: 1rem;
-  $small-spacing: 0.5rem;
+$bloc-spacing: 2rem;
+$large-spacing: 1.5rem;
+$medium-spacing: 1rem;
+$small-spacing: 0.5rem;
 
-  $text-font-size: 1rem;
-  $h1-font-size: 2.5rem;
-  $h2-font-size: 2rem;
-  $h3-font-size: 1.5rem;
-}
+$text-font-size: 1rem;
+$h1-font-size: 2.5rem;
+$h2-font-size: 2rem;
+$h3-font-size: 1.5rem;
 
 $text-font: "Roboto", sans-serif;
 $title-font: "Roboto Slab", serif;
