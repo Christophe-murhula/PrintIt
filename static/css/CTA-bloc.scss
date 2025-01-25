@@ -1,0 +1,17 @@
+@import "config.scss";
+
+.CTA-block {
+  background-color: $tertiary-color;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  h2,
+  p {
+    margin-bottom: $medium-spacing;
+  }
+  h2 {
+    line-height: 100%;
+  }
+}
