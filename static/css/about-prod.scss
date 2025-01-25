@@ -1,0 +1,43 @@
+@import "config.scss";
+
+.about-and-products {
+  position: relative;
+
+  div {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: $medium-spacing;
+
+    h2 {
+      order: 1;
+      position: static;
+      background-color: white;
+      z-index: 1;
+      width: fit-content;
+      padding-bottom: $small-spacing;
+      padding-right: $medium-spacing;
+    }
+    img {
+      order: 2;
+      position: relative;
+      top: -$medium-spacing;
+      z-index: 0;
+    }
+  }
+
+  &__about {
+    ul {
+      order: 3;
+
+      & > li {
+        margin-bottom: $small-spacing;
+      }
+    }
+  }
+  &__products {
+    p {
+      order: 3;
+    }
+  }
+}

@@ -2,6 +2,7 @@
 @import "header.scss";
 @import "CTAs.scss";
 @import "banner.scss";
+@import "about-prod.scss";
 
 * {
   margin: 0;
@@ -35,4 +36,8 @@ button {
 
 body {
   font-family: $text-font;
+}
+
+section:not(.banner) {
+  padding: $bloc-spacing $medium-spacing;
 }
