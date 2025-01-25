@@ -1,0 +1,34 @@
+@import "config.scss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// headers fonts, sizes and weights
+h1,
+h2,
+h3 {
+  font-family: $title-font;
+  font-weight: $title-font-weight;
+}
+h1 {
+  font-size: $h1-font-size;
+}
+h2 {
+  font-size: $h2-font-size;
+}
+h3 {
+  font-size: $h3-font-size;
+}
+
+// buttons font
+button {
+  font-family: $button-font;
+}
+
+body {
+  font-family: $text-font;
+  font-size: $text-font-size;
+}
