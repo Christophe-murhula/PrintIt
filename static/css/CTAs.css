@@ -1,4 +1,15 @@
 #CTA {
+  border: 0px;
   border-radius: 5px;
   padding: 0.5rem 1rem;
+}
+
+#CTA.Quote {
+  background-color: #cd006b;
+  color: white;
+}
+
+#CTA.contact-CTA {
+  background-color: #3396c0;
+  color: white;
 }/*# sourceMappingURL=CTAs.css.map */
