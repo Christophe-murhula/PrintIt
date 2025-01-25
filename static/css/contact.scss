@@ -1,0 +1,26 @@
+.contact {
+  position: relative;
+  background-image: url("../assets/images/magnifying-glass.jpg");
+  background-size: cover;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    backdrop-filter: blur(2px); /* Applique du flou */
+    z-index: 1;
+  }
+
+  h2,
+  ul {
+    z-index: 2;
+    position: relative;
+  }
+
+  img {
+    display: none;
+  }
+}
