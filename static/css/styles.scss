@@ -1,5 +1,6 @@
 @import "config.scss";
 @import "header.scss";
+@import "CTAs.scss";
 
 * {
   margin: 0;
@@ -27,6 +28,8 @@ h3 {
 // buttons font
 button {
   font-family: $button-font;
+  height: fit-content;
+  font-size: $button-text-size;
 }
 
 body {

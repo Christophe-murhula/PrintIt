@@ -3,6 +3,7 @@ header {
   display: flex;
   flex-direction: row;
   justify-content: space-around;
+  align-items: center;
 }
 
 header a {
@@ -13,8 +14,13 @@ header a {
 header img {
   -o-object-fit: cover;
      object-fit: cover;
-  height: 3rem;
+  height: 4rem;
   width: auto;
+}
+
+#CTA {
+  border-radius: 5px;
+  padding: 0.5rem 1rem;
 }
 
 * {
@@ -44,6 +50,9 @@ h3 {
 
 button {
   font-family: "Inria Serif", serif;
+  height: -moz-fit-content;
+  height: fit-content;
+  font-size: 1.2rem;
 }
 
 body {

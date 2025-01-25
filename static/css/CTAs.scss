@@ -1,5 +1,6 @@
 @import "config.scss";
 
-button#CTA {
-  font-family: $button-font;
+#CTA {
+  border-radius: 5px;
+  padding: $small-spacing $medium-spacing;
 }

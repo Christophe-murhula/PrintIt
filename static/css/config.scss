@@ -18,6 +18,8 @@ $text-font: "Roboto", sans-serif;
 $title-font: "Roboto Slab", serif;
 $button-font: "Inria Serif", serif;
 
+$button-text-size: 1.2rem;
+
 $title-font-weight: 900;
 
 // lists of sizes for different screen sizes
@@ -26,5 +28,5 @@ $mobile-font-sizes: (
   h1-size: $h1-font-size,
   h2-size: $h2-font-size,
   h3-size: $h3-font-size,
-  logo-size: 3rem,
+  logo-size: 4rem,
 );
