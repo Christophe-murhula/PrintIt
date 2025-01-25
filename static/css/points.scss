@@ -1,0 +1,40 @@
+@import "config.scss";
+
+.points {
+  position: relative;
+
+  h2 {
+    margin-bottom: $medium-spacing;
+  }
+
+  &__block {
+    display: flex;
+    flex-direction: column;
+    gap: $medium-spacing;
+  }
+
+  &__point {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: $small-spacing;
+    align-items: center;
+
+    &__icon {
+      display: flex;
+      justify-content: center;
+    }
+
+    &__icon img {
+      object-fit: contain;
+      width: 70%;
+      height: auto;
+
+      &[src*="proximity-icon.png"] {
+        width: 60%;
+      }
+      &[src*="quality-icon.png"] {
+        width: 75%;
+      }
+    }
+  }
+}
