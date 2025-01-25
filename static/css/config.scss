@@ -19,3 +19,11 @@ $title-font: "Roboto Slab", serif;
 $button-font: "Inria Serif", serif;
 
 $title-font-weight: 900;
+
+// lists of sizes for different screen sizes
+$mobile-font-sizes: (
+  p-size: $text-font-size,
+  h1-size: $h1-font-size,
+  h2-size: $h2-font-size,
+  h3-size: $h3-font-size,
+);
