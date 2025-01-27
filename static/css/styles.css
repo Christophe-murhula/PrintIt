@@ -433,7 +433,7 @@ header img {
   .footer {
     grid-template-columns: 1fr 1fr 1fr 1fr;
     gap: 1rem;
-    padding: 1rem 3rem;
+    padding: 2rem 3rem;
     direction: rtl;
   }
 }

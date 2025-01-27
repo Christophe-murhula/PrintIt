@@ -11,7 +11,7 @@
   @media screen and (min-width: 916px) {
     grid-template-columns: 1fr 1fr 1fr 1fr;
     gap: $medium-spacing;
-    padding: $medium-spacing $large-spacing * 2;
+    padding: $medium-spacing * 2 $large-spacing * 2;
     direction: rtl;
   }
 
