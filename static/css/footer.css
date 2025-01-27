@@ -12,6 +12,7 @@
     grid-template-columns: 1fr 1fr 1fr 1fr;
     gap: 1rem;
     padding: 1rem 3rem;
+    direction: rtl;
   }
 }
 .footer img {
@@ -50,6 +51,7 @@
 @media screen and (min-width: 916px) {
   .footer__contact {
     grid-column: 3/span 2;
+    direction: ltr;
   }
 }
 .footer__contact h3 {

@@ -12,6 +12,7 @@
     grid-template-columns: 1fr 1fr 1fr 1fr;
     gap: $medium-spacing;
     padding: $medium-spacing $large-spacing * 2;
+    direction: rtl;
   }
 
   img {
@@ -46,6 +47,7 @@
     gap: $medium-spacing;
     @media screen and (min-width: 916px) {
       grid-column: 3 / span 2;
+      direction: ltr;
     }
 
     h3 {
