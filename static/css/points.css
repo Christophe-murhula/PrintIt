@@ -6,6 +6,11 @@
     padding: 2rem 4rem !important;
   }
 }
+@media screen and (min-width: 916px) {
+  .points {
+    padding: 4rem 8rem !important;
+  }
+}
 .points h2 {
   margin-bottom: 1rem;
 }
