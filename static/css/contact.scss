@@ -1,3 +1,5 @@
+@import "config.scss";
+
 .contact {
   position: relative;
   background-image: url("../assets/images/magnifying-glass.jpg");
@@ -14,6 +16,7 @@
     right: 0;
     bottom: 0;
     backdrop-filter: blur(2px); /* Applique du flou */
+    background-color: rgba(255, 255, 255, 0.5);
     z-index: 1;
   }
 
@@ -22,8 +25,30 @@
     z-index: 2;
     position: relative;
   }
+  @media screen and (min-width: 514px) {
+    h2 {
+      margin-bottom: $medium-spacing;
+    }
+  }
 
   img {
     display: none;
+  }
+
+  &__way--mail {
+    display: flex;
+    flex-direction: row;
+  }
+  @media screen and (min-width: 514px) {
+    &__ways li {
+      display: flex;
+      flex-direction: row;
+      gap: $medium-spacing;
+      margin-bottom: $medium-spacing;
+    }
+  }
+
+  &__ways li {
+    @include tri-colors;
   }
 }

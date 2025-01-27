@@ -219,6 +219,7 @@ header img {
   bottom: 0;
   -webkit-backdrop-filter: blur(2px);
           backdrop-filter: blur(2px); /* Applique du flou */
+  background-color: rgba(255, 255, 255, 0.5);
   z-index: 1;
 }
 .contact h2,
@@ -226,8 +227,35 @@ header img {
   z-index: 2;
   position: relative;
 }
+@media screen and (min-width: 514px) {
+  .contact h2 {
+    margin-bottom: 1rem;
+  }
+}
 .contact img {
   display: none;
+}
+.contact__way--mail {
+  display: flex;
+  flex-direction: row;
+}
+@media screen and (min-width: 514px) {
+  .contact__ways li {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+}
+.contact__ways li::before {
+  content: "";
+  display: inline-block;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-image: url("../assets/images/tricolor-icon.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-top: 0.25rem;
 }
 
 .footer {

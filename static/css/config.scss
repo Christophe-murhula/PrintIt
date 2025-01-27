@@ -30,3 +30,17 @@ $mobile-font-sizes: (
   h3-size: $h3-font-size,
   logo-size: 3.5rem,
 );
+
+// lists tri-colors icons pseudo-elements ::before
+@mixin tri-colors {
+  &::before {
+    content: "";
+    display: inline-block;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-image: url("../assets/images/tricolor-icon.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-top: $small-spacing/2;
+  }
+}
