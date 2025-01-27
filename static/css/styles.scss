@@ -55,4 +55,10 @@ body {
 
 section:not(.banner) {
   padding: $bloc-spacing $medium-spacing;
+  @media screen and (min-width: 514px) {
+    padding: $bloc-spacing $bloc-spacing * 2;
+  }
+  @media screen and (min-width: 916px) {
+    padding: $bloc-spacing * 3 $bloc-spacing * 4;
+  }
 }
