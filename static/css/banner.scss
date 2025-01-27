@@ -1,6 +1,9 @@
 .banner {
   position: relative;
   height: 50vh;
+  @media screen and (min-width: 916px) {
+    height: 70vh;
+  }
 
   img {
     object-fit: cover;
@@ -16,6 +19,9 @@
       top: 0;
       left: 0;
       height: 50vh;
+      @media screen and (min-width: 916px) {
+        height: 70vh;
+      }
     }
   }
 
