@@ -53,7 +53,7 @@ $desktop-font-sizes: (
     background-image: url("../assets/images/tricolor-icon.png");
     background-size: contain;
     background-repeat: no-repeat;
-    margin-top: $small-spacing/2;
+    margin-top: calc($small-spacing/2);
     // positionning
     position: absolute;
     top: 0;
