@@ -2,6 +2,9 @@
   position: relative;
   background-image: url("../assets/images/magnifying-glass.jpg");
   background-size: cover;
+  @media screen and (min-width: 514px) {
+    padding: $bloc-spacing $bloc-spacing * 2 !important;
+  }
 
   &::before {
     content: "";

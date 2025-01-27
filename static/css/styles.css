@@ -205,6 +205,11 @@ header img {
   background-image: url("../assets/images/magnifying-glass.jpg");
   background-size: cover;
 }
+@media screen and (min-width: 514px) {
+  .contact {
+    padding: 2rem 4rem !important;
+  }
+}
 .contact::before {
   content: "";
   position: absolute;
