@@ -1,0 +1,46 @@
+@import "config.scss";
+
+.footer {
+  background-color: $footer-bg;
+  padding: $medium-spacing;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $medium-spacing;
+  align-items: center;
+  color: white;
+
+  img {
+    background-color: white;
+    object-fit: contain;
+    height: map-get($mobile-font-sizes, logo-size) - 0.3rem;
+    width: auto;
+    padding: $small-spacing;
+  }
+
+  & .CTAs {
+    display: flex;
+    flex-direction: column;
+    gap: $small-spacing;
+
+    button {
+      font-size: $button-text-size * 0.7;
+    }
+  }
+
+  &__contact {
+    grid-column: 1 / span 2;
+    display: flex;
+    flex-direction: row;
+    gap: $medium-spacing;
+
+    h3 {
+      font-size: map-get($mobile-font-sizes, h3-size) * 0.6;
+      margin-bottom: $medium-spacing;
+    }
+
+    ul {
+      list-style-type: none;
+      font-size: $text-font-size * 0.8;
+    }
+  }
+}
