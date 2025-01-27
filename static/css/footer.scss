@@ -8,6 +8,11 @@
   gap: $medium-spacing;
   align-items: center;
   color: white;
+  @media screen and (min-width: 916px) {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: $medium-spacing;
+    padding: $medium-spacing $large-spacing * 2;
+  }
 
   img {
     background-color: white;
@@ -32,6 +37,9 @@
     display: flex;
     flex-direction: row;
     gap: $medium-spacing;
+    @media screen and (min-width: 916px) {
+      grid-column: 3 / span 2;
+    }
 
     h3 {
       font-size: map-get($mobile-font-sizes, h3-size) * 0.6;

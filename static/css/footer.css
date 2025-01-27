@@ -7,6 +7,13 @@
   align-items: center;
   color: white;
 }
+@media screen and (min-width: 916px) {
+  .footer {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1rem;
+    padding: 1rem 3rem;
+  }
+}
 .footer img {
   background-color: white;
   -o-object-fit: contain;
@@ -28,6 +35,11 @@
   display: flex;
   flex-direction: row;
   gap: 1rem;
+}
+@media screen and (min-width: 916px) {
+  .footer__contact {
+    grid-column: 3/span 2;
+  }
 }
 .footer__contact h3 {
   font-size: 0.9rem;
