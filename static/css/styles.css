@@ -444,10 +444,21 @@ header img {
   width: auto;
   padding: 0.5rem;
 }
+@media screen and (min-width: 916px) {
+  .footer img {
+    height: 4.7rem;
+  }
+}
 .footer .CTAs {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
+}
+@media screen and (min-width: 916px) {
+  .footer .CTAs {
+    flex-direction: row;
+    gap: 0.5rem;
+  }
 }
 .footer .CTAs button {
   font-size: 0.7rem;

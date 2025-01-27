@@ -20,12 +20,19 @@
     height: map-get($mobile-font-sizes, logo-size) - 0.3rem;
     width: auto;
     padding: $small-spacing;
+    @media screen and (min-width: 916px) {
+      height: map-get($desktop-font-sizes, logo-size) - 0.3rem;
+    }
   }
 
   & .CTAs {
     display: flex;
     flex-direction: column;
     gap: $small-spacing;
+    @media screen and (min-width: 916px) {
+      flex-direction: row;
+      gap: $small-spacing;
+    }
 
     button {
       font-size: $button-text-size * 0.7;
