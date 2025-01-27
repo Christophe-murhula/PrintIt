@@ -77,7 +77,9 @@
   }
 
   &__products {
-    direction: rtl;
+    @media screen and (min-width: 916px) {
+      direction: rtl;
+    }
     p {
       order: 3;
       direction: ltr;

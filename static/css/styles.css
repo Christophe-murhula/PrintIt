@@ -209,8 +209,10 @@ header img {
   top: 0;
   left: 0;
 }
-.about-and-products__products {
-  direction: rtl;
+@media screen and (min-width: 916px) {
+  .about-and-products__products {
+    direction: rtl;
+  }
 }
 .about-and-products__products p {
   order: 3;
