@@ -20,6 +20,11 @@
     display: flex;
     flex-direction: column;
     gap: $medium-spacing;
+    @media screen and (min-width: 916px) {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-auto-flow: dense;
+    }
   }
 
   &__point {
