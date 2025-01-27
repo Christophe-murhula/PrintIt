@@ -366,6 +366,9 @@ header img {
   .contact h2 {
     margin-bottom: 1rem;
   }
+  .contact p {
+    line-height: 160%;
+  }
 }
 @media screen and (min-width: 916px) {
   .contact h3 {
