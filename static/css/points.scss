@@ -11,6 +11,9 @@
 
   h2 {
     margin-bottom: $medium-spacing;
+    @media screen and (min-width: 916px) {
+      text-align: center;
+    }
   }
 
   &__block {

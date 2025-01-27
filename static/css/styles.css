@@ -271,6 +271,11 @@ header img {
 .points h2 {
   margin-bottom: 1rem;
 }
+@media screen and (min-width: 916px) {
+  .points h2 {
+    text-align: center;
+  }
+}
 .points__block {
   display: flex;
   flex-direction: column;
