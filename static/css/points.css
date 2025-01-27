@@ -10,6 +10,10 @@
   .points {
     padding: 4rem 8rem !important;
   }
+  .points h3 {
+    font-size: 1.575rem;
+    margin-bottom: 1.5rem;
+  }
 }
 .points h2 {
   margin-bottom: 1rem;
@@ -17,7 +21,11 @@
 @media screen and (min-width: 916px) {
   .points h2 {
     text-align: center;
+    margin-bottom: 2.7rem;
   }
+}
+.points p {
+  line-height: 160%;
 }
 .points__block {
   display: flex;
@@ -53,16 +61,42 @@
   width: 70%;
   height: auto;
 }
+@media screen and (min-width: 916px) {
+  .points__point__icon img {
+    width: 60%;
+  }
+}
 .points__point__icon img[src*="proximity-icon.png"] {
   width: 60%;
 }
+@media screen and (min-width: 916px) {
+  .points__point__icon img[src*="proximity-icon.png"] {
+    width: 60%;
+  }
+}
 .points__point__icon img[src*="quality-icon.png"] {
   width: 75%;
+}
+@media screen and (min-width: 916px) {
+  .points__point__icon img[src*="quality-icon.png"] {
+    width: 60%;
+  }
+}
+@media screen and (min-width: 916px) {
+  .points__point__icon img[src*="speedy-icon.png"] {
+    margin-bottom: 0.5rem;
+  }
 }
 @media screen and (min-width: 514px) {
   .points__point__text {
     width: 70%;
     text-align: center;
     margin-bottom: 1rem;
+  }
+}
+@media screen and (min-width: 916px) {
+  .points__point__text {
+    width: 80%;
+    margin-bottom: 0;
   }
 }/*# sourceMappingURL=points.css.map */
