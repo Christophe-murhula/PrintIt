@@ -397,7 +397,6 @@ header img {
   list-style-type: none;
 }
 .contact__ways li {
-  display: flex;
   gap: 0.5rem;
   margin-bottom: 0.5rem;
   position: relative;
@@ -418,6 +417,7 @@ header img {
 }
 @media screen and (min-width: 916px) {
   .contact__ways li {
+    display: flex;
     gap: 1rem;
   }
 }

@@ -58,11 +58,11 @@
   &__ways {
     list-style-type: none;
     li {
-      display: flex;
       gap: $small-spacing;
       margin-bottom: $small-spacing;
       @include tri-colors;
       @media screen and (min-width: 916px) {
+        display: flex;
         gap: $medium-spacing;
       }
     }
