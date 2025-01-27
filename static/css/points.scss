@@ -2,6 +2,9 @@
 
 .points {
   position: relative;
+  @media screen and (min-width: 514px) {
+    padding: $bloc-spacing $bloc-spacing * 2 !important;
+  }
 
   h2 {
     margin-bottom: $medium-spacing;
@@ -18,6 +21,10 @@
     grid-template-columns: 1fr 3fr;
     gap: $small-spacing;
     align-items: center;
+    @media screen and (min-width: 514px) {
+      display: flex;
+      flex-direction: column;
+    }
 
     &__icon {
       display: flex;
@@ -34,6 +41,14 @@
       }
       &[src*="quality-icon.png"] {
         width: 75%;
+      }
+    }
+
+    &__text {
+      @media screen and (min-width: 514px) {
+        width: 70%;
+        text-align: center;
+        margin-bottom: $medium-spacing;
       }
     }
   }

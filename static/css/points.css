@@ -1,6 +1,11 @@
 .points {
   position: relative;
 }
+@media screen and (min-width: 514px) {
+  .points {
+    padding: 2rem 4rem !important;
+  }
+}
 .points h2 {
   margin-bottom: 1rem;
 }
@@ -14,6 +19,12 @@
   grid-template-columns: 1fr 3fr;
   gap: 0.5rem;
   align-items: center;
+}
+@media screen and (min-width: 514px) {
+  .points__point {
+    display: flex;
+    flex-direction: column;
+  }
 }
 .points__point__icon {
   display: flex;
@@ -30,4 +41,11 @@
 }
 .points__point__icon img[src*="quality-icon.png"] {
   width: 75%;
+}
+@media screen and (min-width: 514px) {
+  .points__point__text {
+    width: 70%;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
 }/*# sourceMappingURL=points.css.map */
