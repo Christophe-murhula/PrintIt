@@ -30,6 +30,17 @@ h2 {
 h3 {
   font-size: map-get($mobile-font-sizes, h3-size);
 }
+@media screen and (min-width: 916px) {
+  h1 {
+    font-size: map-get($desktop-font-sizes, h1-size);
+  }
+  h2 {
+    font-size: map-get($desktop-font-sizes, h2-size);
+  }
+  h3 {
+    font-size: map-get($desktop-font-sizes, h3-size);
+  }
+}
 
 // buttons font
 button {
