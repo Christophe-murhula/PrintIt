@@ -59,6 +59,9 @@
       gap: $small-spacing;
       margin-bottom: $small-spacing;
       @include tri-colors;
+      @media screen and (min-width: 916px) {
+        gap: $medium-spacing;
+      }
     }
   }
 }

@@ -411,6 +411,11 @@ header img {
   top: 0;
   left: 0;
 }
+@media screen and (min-width: 916px) {
+  .contact__ways li {
+    gap: 1rem;
+  }
+}
 
 .footer {
   background-color: #28363d;
