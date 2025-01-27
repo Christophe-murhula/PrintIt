@@ -12,6 +12,13 @@ header {
     justify-content: space-between;
   }
 }
+@media screen and (min-width: 916px) {
+  header {
+    padding: 0 8rem;
+    padding-bottom: 1rem;
+    justify-content: space-between;
+  }
+}
 header a {
   height: -moz-fit-content;
   height: fit-content;
@@ -22,6 +29,11 @@ header img {
   height: 3.5rem;
   width: auto;
 }
+@media screen and (min-width: 916px) {
+  header img {
+    height: 5rem;
+  }
+}
 
 #CTA {
   border: none;
@@ -29,6 +41,11 @@ header img {
   padding: 0.5rem 1rem;
 }
 @media screen and (min-width: 514px) {
+  #CTA {
+    padding: 1rem 1.5rem;
+  }
+}
+@media screen and (min-width: 916px) {
   #CTA {
     padding: 1rem 1.5rem;
   }

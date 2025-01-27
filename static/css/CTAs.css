@@ -8,6 +8,11 @@
     padding: 1rem 1.5rem;
   }
 }
+@media screen and (min-width: 916px) {
+  #CTA {
+    padding: 1rem 1.5rem;
+  }
+}
 #CTA.Quote {
   background-color: #cd006b;
   color: white;

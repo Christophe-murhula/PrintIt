@@ -12,6 +12,11 @@ header {
     padding: $medium-spacing $large-spacing;
     justify-content: space-between;
   }
+  @media screen and (min-width: 916px) {
+    padding: 0 $bloc-spacing * 4;
+    padding-bottom: $medium-spacing;
+    justify-content: space-between;
+  }
 
   a {
     height: fit-content;
@@ -21,5 +26,9 @@ header {
     object-fit: cover;
     height: map-get($mobile-font-sizes, logo-size);
     width: auto;
+
+    @media screen and (min-width: 916px) {
+      height: map-get($desktop-font-sizes, logo-size);
+    }
   }
 }

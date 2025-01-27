@@ -12,6 +12,13 @@ header {
     justify-content: space-between;
   }
 }
+@media screen and (min-width: 916px) {
+  header {
+    padding: 0 8rem;
+    padding-bottom: 1rem;
+    justify-content: space-between;
+  }
+}
 header a {
   height: -moz-fit-content;
   height: fit-content;
@@ -21,4 +28,9 @@ header img {
      object-fit: cover;
   height: 3.5rem;
   width: auto;
+}
+@media screen and (min-width: 916px) {
+  header img {
+    height: 5rem;
+  }
 }/*# sourceMappingURL=header.css.map */

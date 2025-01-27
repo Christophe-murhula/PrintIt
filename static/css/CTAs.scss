@@ -8,6 +8,9 @@
   @media screen and (min-width: 514px) {
     padding: $medium-spacing $large-spacing;
   }
+  @media screen and (min-width: 916px) {
+    padding: $medium-spacing $large-spacing;
+  }
 
   &.Quote {
     background-color: $primary-color;

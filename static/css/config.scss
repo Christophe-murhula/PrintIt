@@ -22,13 +22,22 @@ $button-text-size: 1rem;
 
 $title-font-weight: 900;
 
-// lists of sizes for different screen sizes
+// lists of sizes for mobile
 $mobile-font-sizes: (
   p-size: $text-font-size,
   h1-size: $h1-font-size,
   h2-size: $h2-font-size,
   h3-size: $h3-font-size,
   logo-size: 3.5rem,
+);
+
+// lists of sizes for desktop
+$desktop-font-sizes: (
+  p-size: $text-font-size,
+  h1-size: $h1-font-size * 1.5,
+  h2-size: $h2-font-size * 1.5,
+  h3-size: $h3-font-size * 1.5,
+  logo-size: 5rem,
 );
 
 // lists tri-colors icons pseudo-elements ::before
