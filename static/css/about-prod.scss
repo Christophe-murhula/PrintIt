@@ -2,6 +2,9 @@
 
 .about-and-products {
   position: relative;
+  @media screen and (min-width: 514px) {
+    padding: $bloc-spacing $bloc-spacing * 2 !important;
+  }
 
   div {
     position: relative;
@@ -23,6 +26,10 @@
       position: relative;
       top: -$medium-spacing;
       z-index: 0;
+      @media screen and (min-width: 514px) {
+        top: -$bloc-spacing;
+        width: 80%;
+      }
     }
   }
 

@@ -1,6 +1,11 @@
 .about-and-products {
   position: relative;
 }
+@media screen and (min-width: 514px) {
+  .about-and-products {
+    padding: 2rem 4rem !important;
+  }
+}
 .about-and-products div {
   position: relative;
   display: flex;
@@ -22,6 +27,12 @@
   position: relative;
   top: -1rem;
   z-index: 0;
+}
+@media screen and (min-width: 514px) {
+  .about-and-products div img {
+    top: -2rem;
+    width: 80%;
+  }
 }
 .about-and-products__about ul {
   order: 3;
