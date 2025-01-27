@@ -5,6 +5,11 @@
   align-items: center;
   text-align: center;
 }
+@media screen and (min-width: 916px) {
+  .CTA-block {
+    padding: 4rem 8rem !important;
+  }
+}
 .CTA-block h2,
 .CTA-block p {
   margin-bottom: 1rem;

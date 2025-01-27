@@ -6,6 +6,9 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
+  @media screen and (min-width: 916px) {
+    padding: $bloc-spacing * 2 $bloc-spacing * 4 !important;
+  }
 
   h2,
   p {
