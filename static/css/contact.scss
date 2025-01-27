@@ -28,6 +28,12 @@
     }
   }
 
+  h3 {
+    @media screen and (min-width: 916px) {
+      font-size: map-get($mobile-font-sizes, h3-size);
+    }
+  }
+
   img {
     display: none;
   }
@@ -42,6 +48,7 @@
       flex-direction: row;
       gap: $medium-spacing;
       margin-bottom: $medium-spacing;
+      align-items: baseline;
     }
   }
 

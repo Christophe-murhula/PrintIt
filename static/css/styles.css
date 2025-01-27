@@ -367,6 +367,11 @@ header img {
     margin-bottom: 1rem;
   }
 }
+@media screen and (min-width: 916px) {
+  .contact h3 {
+    font-size: 1.5rem;
+  }
+}
 .contact img {
   display: none;
 }
@@ -380,6 +385,7 @@ header img {
     flex-direction: row;
     gap: 1rem;
     margin-bottom: 1rem;
+    align-items: baseline;
   }
 }
 .contact__ways {
