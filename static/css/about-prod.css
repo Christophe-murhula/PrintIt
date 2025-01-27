@@ -36,9 +36,27 @@
 }
 .about-and-products__about ul {
   order: 3;
+  list-style-type: none;
 }
 .about-and-products__about ul > li {
+  width: 100%;
+  display: flex;
   margin-bottom: 0.5rem;
+  position: relative;
+  padding-left: 2rem;
+}
+.about-and-products__about ul > li::before {
+  content: "";
+  display: inline;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-image: url("../assets/images/tricolor-icon.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-top: 0.25rem;
+  position: absolute;
+  top: 0;
+  left: 0;
 }
 .about-and-products__products p {
   order: 3;

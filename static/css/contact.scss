@@ -48,7 +48,13 @@
     }
   }
 
-  &__ways li {
-    @include tri-colors;
+  &__ways {
+    list-style-type: none;
+    li {
+      display: flex;
+      gap: $small-spacing;
+      margin-bottom: $small-spacing;
+      @include tri-colors;
+    }
   }
 }

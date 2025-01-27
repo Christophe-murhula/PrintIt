@@ -36,12 +36,17 @@
   &__about {
     ul {
       order: 3;
+      list-style-type: none;
 
       & > li {
+        width: 100%;
+        display: flex;
         margin-bottom: $small-spacing;
+        @include tri-colors;
       }
     }
   }
+
   &__products {
     p {
       order: 3;
