@@ -4,6 +4,14 @@
   position: relative;
   background-image: url("../assets/images/magnifying-glass.jpg");
   background-size: cover;
+  @media screen and (min-width: 916px) {
+    background-color: $contact-block-bg;
+    background-image: none;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $bloc-spacing;
+  }
 
   &::before {
     content: "";
@@ -15,12 +23,20 @@
     backdrop-filter: blur(2px); /* Applique du flou */
     background-color: rgba(255, 255, 255, 0.5);
     z-index: 1;
+
+    @media screen and (min-width: 916px) {
+      display: none;
+    }
   }
 
   h2,
   ul {
     z-index: 2;
     position: relative;
+    @media screen and (min-width: 916px) {
+      grid-column: 1 / 2;
+      grid-row: 1 / 2;
+    }
   }
   @media screen and (min-width: 514px) {
     h2 {
@@ -33,12 +49,19 @@
 
   h3 {
     @media screen and (min-width: 916px) {
-      font-size: map-get($mobile-font-sizes, h3-size);
+      font-size: map-get($mobile-font-sizes, h3-size) * 0.8;
     }
   }
 
   img {
     display: none;
+    @media screen and (min-width: 916px) {
+      z-index: 2;
+      position: relative;
+      display: inline-block;
+      object-fit: contain;
+      width: 100%;
+    }
   }
 
   &__way--mail {
@@ -57,6 +80,11 @@
 
   &__ways {
     list-style-type: none;
+    @media screen and (min-width: 916px) {
+      margin-top: map-get($desktop-font-sizes, h2-size);
+      padding-top: $bloc-spacing;
+    }
+
     li {
       display: flex;
       gap: $small-spacing;
