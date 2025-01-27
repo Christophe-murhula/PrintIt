@@ -1,17 +1,21 @@
 @import "config.scss";
 
 #CTA {
-  border: 0px;
+  border: none;
   border-radius: 5px;
   padding: $small-spacing $medium-spacing;
-}
 
-#CTA.Quote {
-  background-color: $primary-color;
-  color: white;
-}
+  @media screen and (min-width: 514px) {
+    padding: $medium-spacing $large-spacing;
+  }
 
-#CTA.contact-CTA {
-  background-color: $secondary-color;
-  color: white;
+  &.Quote {
+    background-color: $primary-color;
+    color: white;
+  }
+
+  &.contact-CTA {
+    background-color: $secondary-color;
+    color: white;
+  }
 }

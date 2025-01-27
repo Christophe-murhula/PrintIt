@@ -6,6 +6,12 @@ header {
   align-items: center;
   padding-bottom: 0.5rem;
 }
+@media screen and (min-width: 514px) {
+  header {
+    padding: 1rem 1.5rem;
+    justify-content: space-between;
+  }
+}
 header a {
   height: -moz-fit-content;
   height: fit-content;
@@ -18,16 +24,19 @@ header img {
 }
 
 #CTA {
-  border: 0px;
+  border: none;
   border-radius: 5px;
   padding: 0.5rem 1rem;
 }
-
+@media screen and (min-width: 514px) {
+  #CTA {
+    padding: 1rem 1.5rem;
+  }
+}
 #CTA.Quote {
   background-color: #cd006b;
   color: white;
 }
-
 #CTA.contact-CTA {
   background-color: #3396c0;
   color: white;

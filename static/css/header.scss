@@ -8,6 +8,10 @@ header {
   align-items: center;
 
   padding-bottom: $small-spacing;
+  @media screen and (min-width: 514px) {
+    padding: $medium-spacing $large-spacing;
+    justify-content: space-between;
+  }
 
   a {
     height: fit-content;

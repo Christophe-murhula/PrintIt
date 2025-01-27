@@ -6,6 +6,12 @@ header {
   align-items: center;
   padding-bottom: 0.5rem;
 }
+@media screen and (min-width: 514px) {
+  header {
+    padding: 1rem 1.5rem;
+    justify-content: space-between;
+  }
+}
 header a {
   height: -moz-fit-content;
   height: fit-content;
@@ -13,6 +19,6 @@ header a {
 header img {
   -o-object-fit: cover;
      object-fit: cover;
-  height: 4rem;
+  height: 3.5rem;
   width: auto;
 }/*# sourceMappingURL=header.css.map */
