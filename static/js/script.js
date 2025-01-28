@@ -44,10 +44,18 @@ function animateBanner() {
     // Add click event listener to the right arrow and call the loopBannerElements function
     rightArrow.addEventListener('click', () => {
         loopBannerElements(bannerList, 'right');
+        // Change animation direction
+        bannerList.forEach(banner => {
+            banner.classList.remove('reverse');
+        });
     });
     // Add click event listener to the left arrow and call the loopBannerElements function
     leftArrow.addEventListener('click', () => {
         loopBannerElements(bannerList, 'left');
+        // Change animation direction
+        bannerList.forEach(banner => {
+            banner.classList.add('reverse');
+        });
     });
 }
 // Call the function

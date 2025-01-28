@@ -51,6 +51,7 @@ button {
 
 body {
   font-family: $text-font;
+  overflow: hidden;
 }
 
 section:not(.banner) {
