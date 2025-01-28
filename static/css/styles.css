@@ -599,7 +599,7 @@ button {
 
 body {
   font-family: "Roboto", sans-serif;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
 section:not(.banner) {
