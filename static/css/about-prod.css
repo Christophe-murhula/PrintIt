@@ -28,6 +28,7 @@
   width: fit-content;
   padding-bottom: 0.5rem;
   padding-right: 1rem;
+  justify-self: left;
 }
 @media screen and (min-width: 916px) {
   .about-and-products div h2 {

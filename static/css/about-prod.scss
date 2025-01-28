@@ -28,6 +28,7 @@
       width: fit-content;
       padding-bottom: $small-spacing;
       padding-right: $medium-spacing;
+      justify-self: left;
       @media screen and (min-width: 916px) {
         background-color: transparent;
         height: fit-content;
