@@ -1,3 +1,45 @@
+@keyframes proximity {
+  0% {
+    transform: translateY(0) scaleY(1);
+  }
+  25% {
+    transform: translateY(-0.6rem) scaleY(1.05);
+  }
+  50% {
+    transform: translateY(0) scaleY(0.95);
+  }
+  75% {
+    transform: translateY(-0.3rem) scaleY(1.02);
+  }
+  100% {
+    transform: translateY(0) scaleY(1);
+  }
+}
+@keyframes quality {
+  from {
+    transform: rotateY(180deg);
+  }
+  to {
+    transform: rotateY(0deg);
+  }
+}
+@keyframes speedy {
+  0%, 50% {
+    transform: rotateZ(-10deg) translateX(0.05rem);
+  }
+  25% {
+    transform: translateX(-0.1rem);
+  }
+  50%, 100% {
+    transform: rotateZ(20deg) translateX(0.1rem);
+  }
+  75% {
+    transform: translateX(-0.1rem);
+  }
+  100% {
+    transform: rotateZ(-10deg) translateX(0.05rem);
+  }
+}
 .points {
   position: relative;
 }
@@ -46,6 +88,15 @@
 .points__point__icon {
   display: flex;
   justify-content: center;
+}
+.points__point--proximity:hover .points__point__icon {
+  animation: proximity 0.5s;
+}
+.points__point--quality:hover .points__point__icon {
+  animation: quality 0.5s;
+}
+.points__point--speedy:hover .points__point__icon {
+  animation: speedy 0.15s linear 3;
 }
 .points__point__icon img {
   -o-object-fit: contain;

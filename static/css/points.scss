@@ -1,5 +1,55 @@
 @import "config.scss";
 
+// animation for the proximity icon
+@keyframes proximity {
+  0% {
+    transform: translateY(0) scaleY(1);
+  }
+  25% {
+    transform: translateY(-0.6rem) scaleY(1.05);
+  }
+  50% {
+    transform: translateY(0) scaleY(0.95);
+  }
+  75% {
+    transform: translateY(-0.3rem) scaleY(1.02);
+  }
+  100% {
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+// animation for the quality icon
+@keyframes quality {
+  from {
+    transform: rotateY(180deg);
+  }
+  to {
+    transform: rotateY(0deg);
+  }
+}
+
+// animation for the speedy icon
+@keyframes speedy {
+  0%,
+  50% {
+    transform: rotateZ(-10deg) translateX(0.05rem);
+  }
+  25% {
+    transform: translateX(-0.1rem);
+  }
+  50%,
+  100% {
+    transform: rotateZ(20deg) translateX(0.1rem);
+  }
+  75% {
+    transform: translateX(-0.1rem);
+  }
+  100% {
+    transform: rotateZ(-10deg) translateX(0.05rem);
+  }
+}
+
 .points {
   position: relative;
   @media screen and (min-width: 916px) {
@@ -44,6 +94,16 @@
     &__icon {
       display: flex;
       justify-content: center;
+    }
+
+    &--proximity:hover &__icon {
+      animation: proximity 0.5s;
+    }
+    &--quality:hover &__icon {
+      animation: quality 0.5s;
+    }
+    &--speedy:hover &__icon {
+      animation: speedy 0.15s linear 3;
     }
 
     &__icon img {
