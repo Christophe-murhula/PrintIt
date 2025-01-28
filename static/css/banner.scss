@@ -23,6 +23,10 @@
         height: 70vh;
       }
     }
+    // hide all but the active class element
+    li:not(.active) {
+      display: none;
+    }
   }
 
   &__text {

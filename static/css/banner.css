@@ -27,6 +27,9 @@
     height: 70vh;
   }
 }
+.banner ul li:not(.active) {
+  display: none;
+}
 .banner__text {
   position: absolute;
   top: 50%;
