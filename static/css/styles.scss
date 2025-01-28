@@ -52,6 +52,26 @@ button {
 body {
   font-family: $text-font;
 }
+@media (orientation: landscape) {
+  .container {
+    display: none;
+  }
+  body {
+    position: relative;
+    background-color: $contact-block-bg;
+  }
+  body::before {
+    content: "Please keep the portrait mode";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    font-size: 2rem;
+    color: red;
+  }
+}
 
 section:not(.banner) {
   padding: $bloc-spacing $medium-spacing;

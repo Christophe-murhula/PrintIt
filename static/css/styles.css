@@ -571,6 +571,26 @@ body {
   font-family: "Roboto", sans-serif;
 }
 
+@media (orientation: landscape) {
+  .container {
+    display: none;
+  }
+  body {
+    position: relative;
+    background-color: #e6f4fb;
+  }
+  body::before {
+    content: "Please keep the portrait mode";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    font-size: 2rem;
+    color: red;
+  }
+}
 section:not(.banner) {
   padding: 2rem 1rem;
 }
