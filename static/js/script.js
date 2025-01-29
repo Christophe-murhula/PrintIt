@@ -12,6 +12,7 @@ function loopBannerElements(bannerList, direction) {
         // Check which banner is active and toggle the active class to the next banner
         if (banner.classList.contains('active')) {
             banner.classList.remove('active');
+            banner.classList.add('out');
             // Get the next index according to the direction
             let nextIndex = direction === 'right' ? index + 1 : index - 1;
             // Check if the next index is greater than the banner list length and reset the index to 0
@@ -43,19 +44,21 @@ function animateBanner() {
     
     // Add click event listener to the right arrow and call the loopBannerElements function
     rightArrow.addEventListener('click', () => {
-        loopBannerElements(bannerList, 'right');
         // Change animation direction
         bannerList.forEach(banner => {
             banner.classList.remove('reverse');
+            banner.classList.remove('out');
         });
+        loopBannerElements(bannerList, 'right');
     });
     // Add click event listener to the left arrow and call the loopBannerElements function
     leftArrow.addEventListener('click', () => {
-        loopBannerElements(bannerList, 'left');
         // Change animation direction
         bannerList.forEach(banner => {
             banner.classList.add('reverse');
+            banner.classList.remove('out');
         });
+        loopBannerElements(bannerList, 'left');
     });
 }
 // Call the function

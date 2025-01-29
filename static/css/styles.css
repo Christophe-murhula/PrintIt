@@ -83,7 +83,7 @@ header img {
   opacity: 1;
 }
 
-@keyframes slide-rtl {
+@keyframes slide-in-ltr {
   0% {
     transform: translateX(-100%);
   }
@@ -91,7 +91,15 @@ header img {
     transform: translateX(0);
   }
 }
-@keyframes slide-ltr {
+@keyframes slide-out-ltr {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+@keyframes slide-rtl {
   0% {
     transform: translateX(100%);
   }
@@ -133,10 +141,13 @@ header img {
   }
 }
 .banner ul li:not(.active) {
-  opacity: 0;
+  transform: translateX(-100%);
 }
 .banner ul li.active {
-  opacity: 1;
+  animation: slide-in-ltr 0.35s ease-in-out forwards;
+}
+.banner ul li.out {
+  animation: slide-out-ltr 0.35s ease-in-out forwards;
 }
 .banner__text {
   position: absolute;
