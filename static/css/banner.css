@@ -1,6 +1,6 @@
 @keyframes slide-rtl {
   0% {
-    transform: translateX(100%);
+    transform: translateX(-100%);
   }
   100% {
     transform: translateX(0);
@@ -8,7 +8,7 @@
 }
 @keyframes slide-ltr {
   0% {
-    transform: translateX(-100%);
+    transform: translateX(100%);
   }
   100% {
     transform: translateX(0);
@@ -41,8 +41,6 @@
   top: 0;
   left: 0;
   height: 50vh;
-  transform: translateX(0);
-  transition: transform 0.35s ease-in-out;
 }
 @media screen and (min-width: 916px) {
   .banner ul li {
@@ -50,16 +48,10 @@
   }
 }
 .banner ul li:not(.active) {
-  transform: translateX(-100%);
-}
-.banner ul li:not(.active).reverse {
-  transform: translateX(100%);
+  opacity: 0;
 }
 .banner ul li.active {
-  animation: slide-rtl 0.35s ease-in-out;
-}
-.banner ul li.active.reverse {
-  animation: slide-ltr 0.35s ease-in-out;
+  opacity: 1;
 }
 .banner__text {
   position: absolute;

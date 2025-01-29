@@ -1,7 +1,7 @@
 // animate the banner images sliding in and out
 @keyframes slide-rtl {
   0% {
-    transform: translateX(100%);
+    transform: translateX(-100%);
   }
   100% {
     transform: translateX(0);
@@ -9,7 +9,7 @@
 }
 @keyframes slide-ltr {
   0% {
-    transform: translateX(-100%);
+    transform: translateX(100%);
   }
   100% {
     transform: translateX(0);
@@ -44,31 +44,25 @@
       top: 0;
       left: 0;
       height: 50vh;
-      transform: translateX(0);
-      transition: transform 0.35s ease-in-out;
       @media screen and (min-width: 916px) {
         height: 70vh;
       }
     }
     // hide all but the in-active class element
     li:not(.active) {
-      transform: translateX(-100%);
+      opacity: 0;
     }
-    li:not(.active).reverse {
-      transform: translateX(100%);
-    }
-    // li:not(.active):not(.reverse) {
-    //   transform: translateX(-100%);
-    // }
     // li:not(.active).reverse {
     //   transform: translateX(100%);
     // }
+
     li.active {
-      animation: slide-rtl 0.35s ease-in-out;
+      opacity: 1;
+      // animation: slide-rtl 0.35s ease-in-out forwards;
     }
-    li.active.reverse {
-      animation: slide-ltr 0.35s ease-in-out;
-    }
+    // li.active.reverse {
+    //   animation: slide-ltr 0.35s ease-in-out forwards;
+    // }
   }
 
   &__text {
