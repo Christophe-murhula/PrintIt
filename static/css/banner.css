@@ -95,8 +95,13 @@
   background-color: transparent;
   border: none;
   cursor: pointer;
-  height: 15%;
+  height: 10%;
   transition: opacity 0.4s ease-in-out;
+}
+@media screen and (min-width: 916px) {
+  .banner button {
+    height: 15%;
+  }
 }
 .banner__left-arrow {
   left: 1%;
