@@ -16,12 +16,20 @@
   }
 }
 
-@keyframes slide-rtl {
+@keyframes slide-in-rtl {
   0% {
     transform: translateX(100%);
   }
   100% {
     transform: translateX(0);
+  }
+}
+@keyframes slide-out-rtl {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
   }
 }
 
@@ -73,9 +81,12 @@
     li.out {
       animation: slide-out-ltr 0.35s ease-in-out forwards;
     }
-    // li.active.reverse {
-    //   animation: slide-ltr 0.35s ease-in-out forwards;
-    // }
+    li.active.reverse {
+      animation: slide-in-rtl 0.35s ease-in-out forwards;
+    }
+    li.out.reverse {
+      animation: slide-out-rtl 0.35s ease-in-out forwards;
+    }
   }
 
   &__text {
