@@ -49,12 +49,18 @@
       }
     }
     // hide all but the in-active class element
-    li:not(.active):not(.reverse) {
-      transform: translateX(-100%);
+    li:not(.active) {
+      transform: translateX(-100%) scale(0);
     }
     li:not(.active).reverse {
-      transform: translateX(100%);
+      transform: translateX(100%) scale(0);
     }
+    // li:not(.active):not(.reverse) {
+    //   transform: translateX(-100%);
+    // }
+    // li:not(.active).reverse {
+    //   transform: translateX(100%);
+    // }
     li.active {
       animation: slide-rtl 0.35s ease-in-out;
     }

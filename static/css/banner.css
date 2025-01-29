@@ -47,11 +47,11 @@
     height: 70vh;
   }
 }
-.banner ul li:not(.active):not(.reverse) {
-  transform: translateX(-100%);
+.banner ul li:not(.active) {
+  transform: translateX(-100%) scale(0);
 }
 .banner ul li:not(.active).reverse {
-  transform: translateX(100%);
+  transform: translateX(100%) scale(0);
 }
 .banner ul li.active {
   animation: slide-rtl 0.35s ease-in-out;
