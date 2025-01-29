@@ -19,6 +19,7 @@
 .banner {
   position: relative;
   height: 50vh;
+  overflow: hidden;
   @media screen and (min-width: 916px) {
     height: 70vh;
   }
@@ -43,6 +44,7 @@
       top: 0;
       left: 0;
       height: 50vh;
+      transform: translateX(0);
       transition: transform 0.35s ease-in-out;
       @media screen and (min-width: 916px) {
         height: 70vh;
@@ -50,10 +52,10 @@
     }
     // hide all but the in-active class element
     li:not(.active) {
-      transform: translateX(-100%) scale(0);
+      transform: translateX(-100%);
     }
     li:not(.active).reverse {
-      transform: translateX(100%) scale(0);
+      transform: translateX(100%);
     }
     // li:not(.active):not(.reverse) {
     //   transform: translateX(-100%);

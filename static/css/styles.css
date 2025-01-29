@@ -102,6 +102,7 @@ header img {
 .banner {
   position: relative;
   height: 50vh;
+  overflow: hidden;
 }
 @media screen and (min-width: 916px) {
   .banner {
@@ -125,6 +126,7 @@ header img {
   top: 0;
   left: 0;
   height: 50vh;
+  transform: translateX(0);
   transition: transform 0.35s ease-in-out;
 }
 @media screen and (min-width: 916px) {
@@ -133,10 +135,10 @@ header img {
   }
 }
 .banner ul li:not(.active) {
-  transform: translateX(-100%) scale(0);
+  transform: translateX(-100%);
 }
 .banner ul li:not(.active).reverse {
-  transform: translateX(100%) scale(0);
+  transform: translateX(100%);
 }
 .banner ul li.active {
   animation: slide-rtl 0.35s ease-in-out;
