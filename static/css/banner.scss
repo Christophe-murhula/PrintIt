@@ -68,7 +68,7 @@
     // hide all but the in-active class element
     li:not(.active) {
       //opacity: 0;
-      transform: translateX(-100%);
+      transform: translateX(100%);
     }
     // li:not(.active).reverse {
     //   transform: translateX(100%);
@@ -76,16 +76,16 @@
 
     li.active {
       // opacity: 1;
-      animation: slide-in-ltr 0.35s ease-in-out forwards;
-    }
-    li.out {
-      animation: slide-out-ltr 0.35s ease-in-out forwards;
-    }
-    li.active.reverse {
       animation: slide-in-rtl 0.35s ease-in-out forwards;
     }
-    li.out.reverse {
+    li.out {
       animation: slide-out-rtl 0.35s ease-in-out forwards;
+    }
+    li.active.reverse {
+      animation: slide-in-ltr 0.35s ease-in-out forwards;
+    }
+    li.out.reverse {
+      animation: slide-out-ltr 0.35s ease-in-out forwards;
     }
   }
 

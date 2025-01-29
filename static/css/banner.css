@@ -64,19 +64,19 @@
   }
 }
 .banner ul li:not(.active) {
-  transform: translateX(-100%);
+  transform: translateX(100%);
 }
 .banner ul li.active {
-  animation: slide-in-ltr 0.35s ease-in-out forwards;
-}
-.banner ul li.out {
-  animation: slide-out-ltr 0.35s ease-in-out forwards;
-}
-.banner ul li.active.reverse {
   animation: slide-in-rtl 0.35s ease-in-out forwards;
 }
-.banner ul li.out.reverse {
+.banner ul li.out {
   animation: slide-out-rtl 0.35s ease-in-out forwards;
+}
+.banner ul li.active.reverse {
+  animation: slide-in-ltr 0.35s ease-in-out forwards;
+}
+.banner ul li.out.reverse {
+  animation: slide-out-ltr 0.35s ease-in-out forwards;
 }
 .banner__text {
   position: absolute;
